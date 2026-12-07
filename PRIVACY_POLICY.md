@@ -1,6 +1,6 @@
 # PasteKit Privacy Policy
 
-_Last updated: December 6, 2026_
+_Last updated: December 8, 2026_
 
 PasteKit stores your snippets and preferences on your device. The app and its keyboard and share extensions use the PasteKit App Group to make saved snippets available to those features. Private snippets are excluded from the keyboard. PasteKit does not require an account.
 
