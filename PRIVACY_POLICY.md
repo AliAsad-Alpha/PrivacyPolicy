@@ -1,12 +1,12 @@
 # TextDeck Privacy Policy
 
-_Last updated: December 8, 2026_
+_Last updated: December 17, 2026_
 
 TextDeck stores your snippets and preferences on your device. The app and its keyboard and share extensions use the TextDeck App Group to make saved snippets available to those features. Private snippets are excluded from the keyboard. TextDeck does not require an account.
 
 ## Advertising
 
-Advertising is not currently enabled in TextDeck. If advertising is added, this policy and the App Store privacy disclosures will be updated before ads are served. TextDeck does not include snippet text, titles, or categories in ad requests.
+The free version of TextDeck can show Google Mobile Ads banners in the Library. Premium is ad-free. Google Mobile Ads may collect the device IP address or approximate location, device identifiers (including the advertising identifier when available), ad views and interactions, and diagnostic or performance information for advertising, analytics, fraud prevention, and SDK performance. Google consent messages are presented when required by the configured AdMob privacy settings, and TextDeck provides an advertising privacy choices control when Google requires it. TextDeck never sends snippet text, titles, or categories in ad requests. Production AdMob IDs are configured for the free Library banner; ad requests are gated by Google UMP consent status.
 
 ## Backups
 
