@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy policy for iValut, a local-first iOS vault.">
+<title>iValut Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--canvas:#f1f3f7;--card:#fff;--ink:#17243b;--body:#334155;--muted:#64748b;--accent:#3867c8;--line:#dbe2ec}
+@media(prefers-color-scheme:dark){:root{--canvas:#101722;--card:#182231;--ink:#eef3ff;--body:#d4deed;--muted:#9aaac0;--accent:#9bbaff;--line:#2a394d}}
+*{box-sizing:border-box}body{margin:0;padding:24px 18px 48px;background:var(--canvas);color:var(--body);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{width:min(100%,760px);margin:0 auto}.hero{padding:30px 26px;border-radius:24px;background:linear-gradient(135deg,#244b9a,#17243b);color:#fff;margin-bottom:18px}h1{font-size:30px;line-height:1.15;margin:0 0 8px;letter-spacing:-.5px}.lead{margin:0;color:#e5edff}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:12px 0}h2{color:var(--ink);font-size:18px;line-height:1.3;margin:0 0 9px}p{margin:0 0 10px}p:last-child{margin-bottom:0}a{color:var(--accent);text-underline-offset:3px}.updated{color:var(--muted);font-size:13px;text-align:center;margin:22px 0 0}
+</style>
+</head>
+<body><main>
+<header class="hero"><h1>iValut Privacy Policy</h1><p class="lead">Your vault is designed to stay on your device.</p></header>
+<section class="card"><h2>Summary</h2><p>iValut is designed as a local-first vault. The app does not require an account. Vault content is stored on your device, and the app does not operate a service that receives or stores your vault content on a server.</p></section>
+<section class="card"><h2>Information stored on your device</h2><p>You may store photos, videos, documents, audio, notes, and password records in the vault. Album and resource details are stored locally. The app also stores local settings such as language, appearance, profile name, selected avatar, and optional profile image. Your vault PIN verifier and encryption keys use Apple Keychain services.</p><p>Vault resource file contents are encrypted with AES-GCM before being written to local vault storage. Password AutoFill uses an encrypted local shared store so the iValut app and its AutoFill extension can access saved password records after you authenticate. Profile settings and the optional profile image are stored locally but are not part of the encrypted vault-file store.</p></section>
+<section class="card"><h2>Photos, files, camera, and permissions</h2><p>You choose which photos, videos, and files to import. Camera access is used when you choose to capture a photo. If you turn on the option to remove imported originals from Photos, iValut requests the required Photos permission and attempts removal only after the vault copy has been saved. You can decline these permissions and continue using features that do not need them.</p></section>
+<section class="card"><h2>Network and sharing</h2><p>The app’s vault does not sync to iValut servers or a cloud service. iValut does not include advertising or analytics SDKs according to the current project configuration. If you use Password AutoFill, the credential you select is provided by iOS to the website or app where you requested it. That destination then handles the credential under its own privacy practices.</p></section>
+<section class="card"><h2>Retention and deletion</h2><p>Your vault and profile data remain on your device until you delete them or remove iValut. You can delete individual vault resources or albums from within the app, including permanent deletion from Trash. Removing iValut removes its local app data according to iOS behavior. Data copied or exported outside the app is managed separately in the destination you chose.</p></section>
+<section class="card"><h2>Children</h2><p>iValut is a general-purpose personal vault and is not designed to collect information from children. Because vault content remains on the device, iValut does not receive that content.</p></section>
+<section class="card"><h2>Changes to this policy</h2><p>This policy will be updated if the app’s data practices change. The date above indicates the latest revision.</p></section>
+<section class="card"><h2>Contact and support</h2><p>For help or privacy questions, open an issue in the <a href="https://github.com/AliAsad-Alpha/ValutX/issues">iValut GitHub repository</a>. Do not include your PIN, passwords, private vault content, or other sensitive information in an issue.</p></section>
+<p class="updated">Last updated December 25, 2026</p>
+</main></body></html>
