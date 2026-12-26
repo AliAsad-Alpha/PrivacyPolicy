@@ -1,6 +1,6 @@
 # TextDeck Privacy Policy
 
-_Last updated: December 19, 2026_
+_Last updated: December 26, 2026_
 
 TextDeck stores your snippets and preferences on your device. The app and its keyboard and share extensions use the TextDeck App Group to make saved snippets available to those features. Private snippets are excluded from the keyboard. TextDeck does not require an account.
 
